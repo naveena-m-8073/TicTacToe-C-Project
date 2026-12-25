@@ -40,4 +40,4 @@ Cells are numbered 1 to 9:
 |------|-----------|
 | Lakshana K | Program design, board functions |
 | Naveena M | Game logic, input handling, computer player, scoreboard |
-| Nathiya R | Testing, report writing, GitHub repository |
+| Nithyashree K M | Testing, report writing, GitHub repository |
